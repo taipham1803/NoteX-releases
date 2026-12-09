@@ -39,7 +39,8 @@ nav.main a:hover{background:#fff}
 .btn{display:inline-block;padding:14px 24px;border-radius:999px;font-weight:700;text-decoration:none;color:var(--indigo-d);background:#fff;border:2px solid var(--indigo)}
 .btn:hover{background:#EEF0FF}
 .visual{position:relative;display:grid;place-items:center;padding:10px 0 30px}
-.ipad{width:100%;max-width:560px;filter:drop-shadow(0 24px 30px rgba(45,49,66,.22))}
+.hero-video{width:100%;max-width:640px;aspect-ratio:16/9;border-radius:24px;background:#8F6BFF;box-shadow:0 24px 50px rgba(45,49,66,.25);object-fit:cover}
+@media(prefers-reduced-motion:reduce){.hero-video{animation:none}}
 .nex-hero{position:absolute;left:-2px;bottom:-14px;width:clamp(96px,22vw,150px)}
 .float{animation:float 5s ease-in-out infinite}
 @keyframes float{50%{transform:translateY(-10px)}}
