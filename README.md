@@ -1,4 +1,4 @@
-# NoteX - Study Note: landing site
+# MewNote: Study Notes & PDF: landing site
 
 Static site (plain HTML/CSS/JS, no build step) for https://taipham1803.github.io/NoteX-releases/
 
