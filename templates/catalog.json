@@ -1,0 +1,310 @@
+{
+  "templates" : [
+    {
+      "accent" : "5B6CFF",
+      "bytes" : 21498,
+      "category" : "planner",
+      "id" : "daily-planner",
+      "names" : {
+        "ar" : "مخطط يومي",
+        "en" : "Daily planner",
+        "es" : "Planificador diario",
+        "ja" : "デイリープランナー",
+        "ko" : "데일리 플래너",
+        "vi" : "Kế hoạch ngày",
+        "zh-Hans" : "每日计划"
+      },
+      "pages" : 1,
+      "pdf" : "daily-planner.pdf",
+      "pro" : false,
+      "thumb" : "daily-planner.png"
+    },
+    {
+      "accent" : "34C3A0",
+      "bytes" : 15240,
+      "category" : "planner",
+      "id" : "weekly-planner",
+      "names" : {
+        "ar" : "مخطط أسبوعي",
+        "en" : "Weekly planner",
+        "es" : "Planificador semanal",
+        "ja" : "ウィークリープランナー",
+        "ko" : "위클리 플래너",
+        "vi" : "Kế hoạch tuần",
+        "zh-Hans" : "每周计划"
+      },
+      "pages" : 1,
+      "pdf" : "weekly-planner.pdf",
+      "pro" : false,
+      "thumb" : "weekly-planner.png"
+    },
+    {
+      "accent" : "FF8A5B",
+      "bytes" : 21366,
+      "category" : "planner",
+      "id" : "monthly-calendar",
+      "names" : {
+        "ar" : "تقويم شهري",
+        "en" : "Monthly calendar",
+        "es" : "Calendario mensual",
+        "ja" : "マンスリーカレンダー",
+        "ko" : "월간 달력",
+        "vi" : "Lịch tháng",
+        "zh-Hans" : "月历"
+      },
+      "pages" : 1,
+      "pdf" : "monthly-calendar.pdf",
+      "pro" : false,
+      "thumb" : "monthly-calendar.png"
+    },
+    {
+      "accent" : "E65C9C",
+      "bytes" : 39566,
+      "category" : "life",
+      "id" : "habit-tracker",
+      "names" : {
+        "ar" : "متتبع العادات",
+        "en" : "Habit tracker",
+        "es" : "Registro de hábitos",
+        "ja" : "習慣トラッカー",
+        "ko" : "습관 트래커",
+        "vi" : "Theo dõi thói quen",
+        "zh-Hans" : "习惯追踪"
+      },
+      "pages" : 1,
+      "pdf" : "habit-tracker.pdf",
+      "pro" : false,
+      "thumb" : "habit-tracker.png"
+    },
+    {
+      "accent" : "5B9BFF",
+      "bytes" : 18000,
+      "category" : "life",
+      "id" : "todo-list",
+      "names" : {
+        "ar" : "قائمة المهام",
+        "en" : "To-do list",
+        "es" : "Lista de tareas",
+        "ja" : "ToDoリスト",
+        "ko" : "할 일 목록",
+        "vi" : "Danh sách việc cần làm",
+        "zh-Hans" : "待办清单"
+      },
+      "pages" : 1,
+      "pdf" : "todo-list.pdf",
+      "pro" : false,
+      "thumb" : "todo-list.png"
+    },
+    {
+      "accent" : "7C5CFF",
+      "bytes" : 20272,
+      "category" : "study",
+      "id" : "study-timetable",
+      "names" : {
+        "ar" : "جدول الدراسة",
+        "en" : "Study timetable",
+        "es" : "Horario de estudio",
+        "ja" : "時間割",
+        "ko" : "시간표",
+        "vi" : "Thời khóa biểu",
+        "zh-Hans" : "课程表"
+      },
+      "pages" : 1,
+      "pdf" : "study-timetable.pdf",
+      "pro" : false,
+      "thumb" : "study-timetable.png"
+    },
+    {
+      "accent" : "F5A623",
+      "bytes" : 22416,
+      "category" : "study",
+      "id" : "exam-planner",
+      "names" : {
+        "ar" : "مخطط مراجعة الامتحانات",
+        "en" : "Exam revision planner",
+        "es" : "Plan de repaso para exámenes",
+        "ja" : "試験勉強プランナー",
+        "ko" : "시험 공부 플래너",
+        "vi" : "Kế hoạch ôn thi",
+        "zh-Hans" : "考试复习计划"
+      },
+      "pages" : 1,
+      "pdf" : "exam-planner.pdf",
+      "pro" : true,
+      "thumb" : "exam-planner.png"
+    },
+    {
+      "accent" : "2F80ED",
+      "bytes" : 15336,
+      "category" : "study",
+      "id" : "lecture-notes",
+      "names" : {
+        "ar" : "ملاحظات المحاضرة",
+        "en" : "Lecture notes",
+        "es" : "Apuntes de clase",
+        "ja" : "講義ノート",
+        "ko" : "강의 노트",
+        "vi" : "Ghi chép bài giảng",
+        "zh-Hans" : "听课笔记"
+      },
+      "pages" : 1,
+      "pdf" : "lecture-notes.pdf",
+      "pro" : false,
+      "thumb" : "lecture-notes.png"
+    },
+    {
+      "accent" : "00A6A6",
+      "bytes" : 14389,
+      "category" : "study",
+      "id" : "vocabulary",
+      "names" : {
+        "ar" : "قائمة المفردات",
+        "en" : "Vocabulary list",
+        "es" : "Lista de vocabulario",
+        "ja" : "単語帳",
+        "ko" : "단어장",
+        "vi" : "Sổ từ vựng",
+        "zh-Hans" : "生词本"
+      },
+      "pages" : 1,
+      "pdf" : "vocabulary.pdf",
+      "pro" : false,
+      "thumb" : "vocabulary.png"
+    },
+    {
+      "accent" : "A0522D",
+      "bytes" : 19053,
+      "category" : "study",
+      "id" : "reading-log",
+      "names" : {
+        "ar" : "سجل القراءة",
+        "en" : "Reading log",
+        "es" : "Registro de lectura",
+        "ja" : "読書記録",
+        "ko" : "독서 기록",
+        "vi" : "Nhật ký đọc sách",
+        "zh-Hans" : "阅读记录"
+      },
+      "pages" : 1,
+      "pdf" : "reading-log.pdf",
+      "pro" : true,
+      "thumb" : "reading-log.png"
+    },
+    {
+      "accent" : "6C7A89",
+      "bytes" : 14447,
+      "category" : "work",
+      "id" : "meeting-notes",
+      "names" : {
+        "ar" : "ملاحظات الاجتماع",
+        "en" : "Meeting notes",
+        "es" : "Notas de reunión",
+        "ja" : "議事録",
+        "ko" : "회의록",
+        "vi" : "Biên bản họp",
+        "zh-Hans" : "会议记录"
+      },
+      "pages" : 1,
+      "pdf" : "meeting-notes.pdf",
+      "pro" : false,
+      "thumb" : "meeting-notes.png"
+    },
+    {
+      "accent" : "27AE60",
+      "bytes" : 15450,
+      "category" : "life",
+      "id" : "budget",
+      "names" : {
+        "ar" : "الميزانية الشهرية",
+        "en" : "Monthly budget",
+        "es" : "Presupuesto mensual",
+        "ja" : "家計簿",
+        "ko" : "월간 예산",
+        "vi" : "Ngân sách tháng",
+        "zh-Hans" : "每月预算"
+      },
+      "pages" : 1,
+      "pdf" : "budget.pdf",
+      "pro" : true,
+      "thumb" : "budget.png"
+    },
+    {
+      "accent" : "FFB84D",
+      "bytes" : 17233,
+      "category" : "life",
+      "id" : "gratitude-journal",
+      "names" : {
+        "ar" : "يوميات الامتنان",
+        "en" : "Gratitude journal",
+        "es" : "Diario de gratitud",
+        "ja" : "感謝日記",
+        "ko" : "감사 일기",
+        "vi" : "Nhật ký biết ơn",
+        "zh-Hans" : "感恩日记"
+      },
+      "pages" : 1,
+      "pdf" : "gratitude-journal.pdf",
+      "pro" : true,
+      "thumb" : "gratitude-journal.png"
+    },
+    {
+      "accent" : "9B51E0",
+      "bytes" : 15770,
+      "category" : "creative",
+      "id" : "storyboard",
+      "names" : {
+        "ar" : "لوحة القصة",
+        "en" : "Storyboard",
+        "es" : "Guion gráfico",
+        "ja" : "絵コンテ",
+        "ko" : "스토리보드",
+        "vi" : "Kịch bản phân cảnh",
+        "zh-Hans" : "故事板"
+      },
+      "pages" : 1,
+      "pdf" : "storyboard.pdf",
+      "pro" : true,
+      "thumb" : "storyboard.png"
+    },
+    {
+      "accent" : "EB5757",
+      "bytes" : 16515,
+      "category" : "study",
+      "id" : "mind-map",
+      "names" : {
+        "ar" : "خريطة ذهنية",
+        "en" : "Mind map",
+        "es" : "Mapa mental",
+        "ja" : "マインドマップ",
+        "ko" : "마인드맵",
+        "vi" : "Sơ đồ tư duy",
+        "zh-Hans" : "思维导图"
+      },
+      "pages" : 1,
+      "pdf" : "mind-map.pdf",
+      "pro" : false,
+      "thumb" : "mind-map.png"
+    },
+    {
+      "accent" : "1ABC9C",
+      "bytes" : 19331,
+      "category" : "planner",
+      "id" : "goals-year",
+      "names" : {
+        "ar" : "أهداف العام",
+        "en" : "Year goals",
+        "es" : "Metas del año",
+        "ja" : "年間目標",
+        "ko" : "연간 목표",
+        "vi" : "Mục tiêu năm",
+        "zh-Hans" : "年度目标"
+      },
+      "pages" : 1,
+      "pdf" : "goals-year.pdf",
+      "pro" : true,
+      "thumb" : "goals-year.png"
+    }
+  ],
+  "updated" : "2026-12-10",
+  "version" : 1
+}
